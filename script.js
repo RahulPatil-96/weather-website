@@ -16,7 +16,7 @@ class WeatherAPI {
         });
 
         // Initial weather
-        this.fetchWeather("Durgapur");
+        this.fetchWeather("Pune");
     }
 
     async fetchWeather(city) {
